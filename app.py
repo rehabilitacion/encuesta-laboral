@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import os
-from datetime import datetime
+from datetime import dattime
 
 st.set_page_config(page_title="Portal de Selección", page_icon="📋")
 
